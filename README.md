@@ -22,7 +22,6 @@
 |---|---|
 | 🧩 **[low-level-design-101](https://github.com/ShubhiJain67/low-level-design-101)** | Runnable Java for the *Low Level Design 101* playlist: creational, structural and behavioral patterns, concurrency, and full LLD problems |
 | 🧠 **[dsa-101](https://github.com/ShubhiJain67/dsa-101)** | DSA organised by pattern, the way it's taught on the channel |
-| 🌐 **[yourtechbuddy101](https://github.com/ShubhiJain67/yourtechbuddy101)** | The source for yourtechbuddy101.com, which I built on my own (details below) |
 
 ### 🛠️ What I built: [yourtechbuddy101.com](https://yourtechbuddy101.com)
 
