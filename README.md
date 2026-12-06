@@ -25,13 +25,44 @@
 
 ### 🛠️ What I built: [yourtechbuddy101.com](https://yourtechbuddy101.com)
 
-A platform to learn and practice DSA, LLD and system design. I designed, built and run it on my own.
+A platform to learn and practice DSA, LLD and system design. I designed, built and run it on my own. Here's what you get with **Premium**:
 
-- 🤖 **AI-reviewed mock interviews** for LLD and HLD, scored with fixes and follow-up questions
-- ▶️ **Dry-run visualiser** that steps through code line by line. Python runs in the browser; other languages run on a sandboxed Docker runner (no network, memory and time limits).
-- 💻 **Code playground** for 7 languages
-- 📊 **Interactive DSA visualisers** and all **23 GoF design patterns** with code
-- 🔐 **Google sign-in, per-lesson progress, live Razorpay payments** and an admin CMS for courses and content
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yourtechbuddy101.com/practice/"><img width="800" height="456" alt="mock-interview-report" src="https://github.com/user-attachments/assets/df97a9c5-50af-4fc1-877d-2ab1549fe58f" /></a>
+      <b>🤖 Mock interviews with a real report</b><br/>
+      LLD and system design mocks, step by step: requirements, entities, UML, code and a twist. You get a score for every step, a hire signal, and the top things to fix.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yourtechbuddy101.com/dryrun/"><img width="800" height="500" alt="dry-run-visualiser" src="https://github.com/user-attachments/assets/3d234c63-e0f8-409e-b888-536e0a622af1" />
+</a>
+      <b>▶️ Dry-run visualiser</b><br/>
+      Paste your own code and step through it line by line. See every variable change and which index each pointer is on.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yourtechbuddy101.com/companies/"><img width="800" height="500" alt="company-checklist" src="https://github.com/user-attachments/assets/c541680d-d55f-4385-8e70-7809c20a0907" />
+</a>
+      <b>🏢 Prepare by company</b><br/>
+      DSA, LLD, HLD and leadership-principle checklists for each company. Must-dos are starred, and each design links to its own mock interview.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yourtechbuddy101.com/prep/"><img width="800" height="500" alt="prep-planner" src="https://github.com/user-attachments/assets/82ef15cd-0886-433f-ac2b-7f9052f9c14a" />
+</a>
+      <b>📅 Your own prep plan</b><br/>
+      Tell it your target company, interview date and weak spots, and get a day-by-day calendar built from the site's topics, problems and mocks.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://yourtechbuddy101.com">
+</a>
+</p>
+
+Also on the site: a code playground, interactive DSA visualisers, all 23 GoF design patterns with code, and Google sign-in with progress saved.
 
 **Stack:** static frontend on GitHub Pages · Cloudflare Workers API · D1 (SQLite) · Workers AI · Razorpay · Docker
 
